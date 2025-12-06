@@ -1,0 +1,10 @@
+```python
+import random
+
+def generate_random_message():
+    messages = ["Hello, World!", "Have a great day!", "Coding is fun", "Python is awesome", "Keep learning and growing"]
+    return random.choice(messages)
+
+for _ in range(10):
+    print(generate_random_message())
+```
